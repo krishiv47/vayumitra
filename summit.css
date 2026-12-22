@@ -262,7 +262,7 @@ footer p { width: calc(225 * var(--u)); }
   .story { height: auto; }
   .story .tale { width: auto; margin-top: 24px; font-size: 17px; }
   .story .tale .big { font-size: 26px; }
-  .story .photo { position: relative; right: auto; width: 100% !important; height: auto; aspect-ratio: 1; margin-top: 36px; }
+  .story .photo { position: relative; top: 0; right: auto; width: 100% !important; height: auto; aspect-ratio: 1; margin-top: 36px; }
   .join { height: 780px !important; padding-top: 54px; }
   .join h2 { position: relative; left: 0; top: 0; }
   .facts { position: absolute; left: 24px; right: 24px; top: auto; bottom: 40px; display: grid; grid-template-columns: 1fr 1fr; gap: 28px 12px; }
@@ -295,6 +295,93 @@ footer p { width: calc(225 * var(--u)); }
   .join { height: 600px !important; }
   .join h2 { max-width: 560px; }
   .facts { grid-template-columns: repeat(4, 1fr); }
+}
+/* upright phones: the laptop composition, kept side by side at phone proportions */
+@media (max-width: 599px) {
+  :root { --m: 20px; }
+  body { font-size: 14px; line-height: 1.35; }
+  h1 { font-size: min(32px, calc((100vw - 40px) / 10.3)); } h2 { font-size: 28px; }
+  h3 { font-size: 15px; } dt { font-size: 18px; }
+  section { padding: 28px 20px; }
+  .bar .logo { left: 20px; } .menu { right: 8px; }
+
+  /* title and mark on top, dial centred on the second rule, text beneath it */
+  .hero { height: 660px !important; }
+  h1 { top: 24px; }
+  .hero-mark { left: auto; right: 20px; top: 22px; height: 26px; }
+  .r2 { top: 300px; }
+  .hero .ring { left: calc(50% - 145px); right: auto; top: 155px; width: 290px !important; }
+  .lead-mark { display: block; top: 476px; height: 22px; }
+  .hero .lead { left: 20px; right: 20px; top: 510px; max-width: 330px; font-size: 15px; }
+
+  /* two points per row, photo in the middle */
+  .why { display: grid; grid-template-columns: 1fr 1fr; gap: 30px 18px; }
+  .why h2 { font-size: min(28px, calc((100vw - 40px) / 12.8)); }
+  .faq h2 { font-size: min(26px, calc((100vw - 40px) / 13.6)); }
+  .why h2, .why .photo { grid-column: 1 / -1; margin: 0; }
+  .why article:nth-of-type(n) { margin: 0; order: 3; }
+  .why article:nth-of-type(-n+2) { order: 1; }
+  .why .photo { order: 2; height: 260px; }
+  article h3 { white-space: normal; }
+  article h3 span { margin-bottom: 8px; padding-left: 34px; }
+  .why article p { margin-top: 6px; }
+
+  .voices ul { display: grid; grid-template: none; grid-template-columns: 1fr 1fr; gap: 32px 0; margin-top: 28px; position: relative; left: 0; right: 0; top: 0; }
+  .voices ul::before, .voices ul::after { display: block; left: 0; }
+  .voices ul::after { left: 50%; }
+  .voices li { margin: 0; padding: 0 8px 0 14px; }
+  .voices li img { width: 84px; height: 84px; }
+  .voices h3 { margin-top: 12px; }
+  .voices li p { margin-top: 6px; }
+
+  /* text sits on the smog and the clear sky; the photo fades up into those colours */
+  .adapt { background: linear-gradient(90deg, #a6a7a3 50%, #95b4d0 50%); }
+  .panel { display: grid; grid-template-columns: 1fr 1fr; column-gap: 24px; padding: 24px 20px 0; }
+  .panel h2 { font-size: min(20px, 4.9vw); }
+  .panel p { font-size: 13.5px; }
+  .next { margin-top: 0; }
+  .adapt .film { height: 380px; margin-top: -10px; }
+  .adapt .film img { -webkit-mask: linear-gradient(transparent, #000 70px); mask: linear-gradient(transparent, #000 70px); }
+  .adapt .ring { left: 20px; right: 20px; bottom: 14px; width: calc(100% - 40px) !important; }
+
+  .faq { display: grid; grid-template-columns: 92px 1fr; column-gap: 20px; }
+  .faq h2, .hr { grid-column: 1 / -1; }
+  .hr { display: block; margin: 20px 0 18px; }
+  .note { margin: 0; font-size: 13px; }
+  .faq dl > div { padding-bottom: 24px; margin-bottom: 16px; }
+  dd { margin-top: 8px; }
+
+  /* headline across, then story beside the video */
+  .story { display: grid; grid-template-columns: 1.25fr 1fr; column-gap: 18px; }
+  .story .tale { display: contents; }
+  .story .tag-line { margin-top: 18px; font-size: 14px; }
+  .story .tale .big { margin: 8px 0 18px; font-size: 25px; }
+  .story .tale p { grid-column: 1; font-size: 14px; line-height: 1.42; }
+  .story .tale p + p { margin-top: 0; }
+  .story .tale p + p:last-child { margin-top: 14px; }
+  .story h2, .story .tale .tag-line, .story .tale .big { grid-column: 1 / -1; }
+  .story .tale .big.big { margin-top: 8px; font: 400 25px/1.1 var(--display); }
+  .story .photo { grid-column: 2; grid-row: 4 / span 2; height: auto; aspect-ratio: auto; margin: 0; }
+  .story .ring { left: 9%; width: 82%; }
+  .story .photo .mark { width: 38%; }
+
+  /* scattered keywords */
+  .join { height: 700px !important; padding-top: 28px; }
+  .facts { left: 20px; right: 20px; bottom: 76px; gap: 30px 14px; }
+  .facts li, .facts li:nth-child(n) { font-size: 17px; line-height: 1.15; }
+  .facts li::before { width: 16px; height: 16px; margin-bottom: 7px; }
+  .facts li:nth-child(even) { transform: translateY(34px); }
+  .facts li:nth-child(4n+3) { margin-left: 26px; }
+  .facts li:nth-child(4n) { margin-left: 18px; }
+
+  footer { grid-template-columns: 1fr 1fr; gap: 0 18px; padding: 28px 20px; }
+  footer .logo, footer .tag { grid-column: 1 / -1; }
+  footer .tag { margin-top: 8px; }
+  .addr, .social { margin-top: 44px; }
+  .social { grid-column: 2; grid-row: 3 / span 2; }
+  footer .social a { padding: 0 20px 22px 0; }
+  .tel { margin-top: 16px; }
+  .copy { grid-column: 1 / -1; margin-top: 16px; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
