@@ -309,7 +309,7 @@ footer p { width: calc(225 * var(--u)); }
   .hero { height: 660px !important; }
   h1 { top: 24px; }
   .hero-mark { left: auto; right: 20px; top: 22px; height: 26px; }
-  .r2 { top: 300px; }
+  .r2 { top: 300px; left: 0; right: 0; }          /* runs edge to edge through the dial */
   .hero .ring { left: calc(50% - 145px); right: auto; top: 155px; width: 290px !important; }
   .lead-mark { display: block; top: 476px; height: 22px; }
   .hero .lead { left: 20px; right: 20px; top: 510px; max-width: 330px; font-size: 15px; }
@@ -321,7 +321,7 @@ footer p { width: calc(225 * var(--u)); }
   .why h2, .why .photo { grid-column: 1 / -1; margin: 0; }
   .why article:nth-of-type(n) { margin: 0; order: 3; }
   .why article:nth-of-type(-n+2) { order: 1; }
-  .why .photo { order: 2; height: 260px; }
+  .why .photo { order: 2; height: 62vw; margin: 0 -20px; width: auto !important; }   /* wide, edge to edge */
   article h3 { white-space: normal; }
   article h3 span { margin-bottom: 8px; padding-left: 34px; }
   .why article p { margin-top: 6px; }
