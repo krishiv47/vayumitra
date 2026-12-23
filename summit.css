@@ -107,11 +107,11 @@ article .tag-line { color: #23733a; margin-top: calc(8 * var(--u)); }
 .pause[aria-pressed=true]::before { width: 0; height: 0; border-width: 6px 0 6px 10px; border-color: transparent transparent transparent #fff; }
 
 /* faq */
-.faq { height: calc(948 * var(--u)); }
+.faq { padding-bottom: calc(20 * var(--u)); }   /* grows with the number of questions */
 .faq h2 { left: var(--m); top: calc(20 * var(--u)); width: calc(422 * var(--u)); }
 .hr { left: var(--m); right: var(--m); top: calc(130 * var(--u)); height: 1px; background: #000; }
 .note { left: var(--m); top: calc(151 * var(--u)); width: calc(276 * var(--u)); }
-.faq dl { left: calc(473 * var(--u)); right: var(--m); top: calc(151 * var(--u)); }
+.faq dl { position: relative; margin: 0 var(--m) 0 calc(473 * var(--u)); padding-top: calc(151 * var(--u)); }
 .faq dl > div { position: relative; padding-bottom: calc(52 * var(--u)); margin-bottom: calc(20 * var(--u)); }
 .faq dl > div:not(:last-child)::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: #000; }
 dd { margin-top: calc(13 * var(--u)); width: calc(672 * var(--u)); }
@@ -254,6 +254,8 @@ footer p { width: calc(225 * var(--u)); }
 
   .hr { display: none; }
   .note { margin: 40px 0; }
+  .faq { padding-bottom: 40px; }
+  .faq dl { margin: 0; padding: 0; }
   .faq dl > div { padding-bottom: 40px; }
   .faq dl > div:last-child { padding: 0; margin: 0; }
   dd { width: auto; }

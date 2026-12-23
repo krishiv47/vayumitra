@@ -1,6 +1,6 @@
-# Vayumitre website
+# Vayumitra website
 
-The Vayumitre landing page: plain HTML, CSS and JavaScript, no build step.
+The Vayumitra landing page: plain HTML, CSS and JavaScript, no build step.
 
 **Live site:** https://krishiv47.github.io/vayumitre/
 
